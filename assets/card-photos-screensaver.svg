@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" role="img" aria-label="Photos-Screensaver: Your own photos as a cinematic slideshow on a TV with a Raspberry Pi">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+rect[style]{animation:p 6s ease-in-out infinite}
+@keyframes p{0%,30%,100%{transform:none}15%{transform:translateY(-5px);opacity:1}}
+@media(prefers-reduced-motion:reduce){rect[style]{animation:none}}
+</style>
+<defs><radialGradient id="g" cx="1" cy="0" r="1"><stop stop-color="#39d98a" stop-opacity=".28"/><stop offset="1" stop-color="#39d98a" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="230" rx="16" fill="#0a0d14"/>
+<rect x="1" y="1" width="598" height="228" rx="15" fill="url(#g)" stroke="#39d98a" stroke-opacity=".45" stroke-width="2"/>
+<g fill="#39d98a"><rect x="416" y="24" width="16" height="16" rx="3" opacity="0.15" style="animation-delay:0.15s"/><rect x="456" y="24" width="16" height="16" rx="3" opacity="0.3" style="animation-delay:0.45s"/><rect x="476" y="24" width="16" height="16" rx="3" opacity="0.15" style="animation-delay:0.60s"/><rect x="476" y="44" width="16" height="16" rx="3" opacity="0.15" style="animation-delay:0.75s"/><rect x="496" y="44" width="16" height="16" rx="3" opacity="0.9" style="animation-delay:0.90s"/><rect x="516" y="64" width="16" height="16" rx="3" opacity="0.3" style="animation-delay:1.20s"/><rect x="536" y="24" width="16" height="16" rx="3" opacity="0.5" style="animation-delay:1.05s"/><rect x="536" y="44" width="16" height="16" rx="3" opacity="0.9" style="animation-delay:1.20s"/><rect x="556" y="24" width="16" height="16" rx="3" opacity="0.5" style="animation-delay:1.20s"/><rect x="556" y="44" width="16" height="16" rx="3" opacity="0.15" style="animation-delay:1.35s"/></g>
+<text x="32" y="80" font-size="33" font-weight="700" fill="#fff">Photos-Screensaver</text>
+<text x="32" y="124" font-size="20" fill="#b3bdc9">Your own photos as a cinematic slideshow</text><text x="32" y="151" font-size="20" fill="#b3bdc9">on a TV with a Raspberry Pi</text>
+<circle cx="39" cy="193" r="7" fill="#e34c26"/><text x="55" y="199" font-size="17" fill="#8b96a5">HTML</text>
+</svg>
